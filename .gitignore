@@ -1,0 +1,19 @@
+# Local environments, caches and operating-system metadata
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+._*
+__MACOSX/
+.cache/
+.jupyter/
+.tmp/
+.env
+.env.*
+!.env.example
+# Recovery working material stays outside this repository
+backups/
+experiments/
+# Required notebooks, data, model files, outputs and scoreboard.csv are tracked.
